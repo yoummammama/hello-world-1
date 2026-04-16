@@ -15,7 +15,7 @@ pipeline {
             }
         }
 
-        stage('Checkout') { //change the below path to your repositoy url
+        stage('Checkout') { //change the below path to your repositoy url vv
             steps {
                 git branch: 'master', url: 'https://github.com/yoummammama/hello-world-1.git'
             }
